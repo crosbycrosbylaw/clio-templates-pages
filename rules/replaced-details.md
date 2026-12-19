@@ -2,7 +2,7 @@
 title: Typed and replaced details
 ---
 
-This rule finds information that a template should take from Clio but does not, or takes from the wrong place. It accounts for 676 of the 1,020 findings and affects 96 of the 97 templates. The exception is BLANK Letter, which was updated on December 11, 2026.
+This rule finds information that a template should take from Clio but does not, or takes from the wrong place. It accounts for 676 of the 2,376 findings and affects 96 of the 97 templates. The exception is BLANK Letter, which was updated on December 11, 2026.
 
 ## What the audit looks for
 
@@ -34,6 +34,14 @@ Every finding under this rule names the exact tag to use. The full list of repla
 ## What the rule leaves alone
 
 The attorneys' names in the letterhead, above the title *Partner* or *Attorney*, are part of the letterhead and stay as typed. The [letterhead rule](letterhead.md) covers them.
+
+## Names of the firm's people
+
+The rule above recognizes the attorneys' names and bar numbers and the firm's email addresses. A second rule looks for the names of the firm's other people typed as plain text, such as a paralegal named in a letter. It reads the names from a list the firm keeps; if the list is missing, the audit says so and does not report the templates as clean.
+
+It finds 4, one in each of the four NOR letters: NOR Our Client Auto Ins, NOR Our Client Medical Ins, NOR Them Auto Ins and PI Ins NOR.
+
+**Correction:** `<< Matter.ResponsibleStaff.Name >>`, which prints whoever is responsible for the matter.
 
 ## Near misses
 

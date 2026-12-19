@@ -2,7 +2,7 @@
 title: Merge tag problems
 ---
 
-These four rules find merge tags that print nothing, print the wrong thing or rely on a field the standard retires.
+These five rules find merge tags that print nothing, print the wrong thing or rely on a field the standard retires, and the gaps that deleted tags left behind: 13 findings in 10 templates.
 
 ## Retired fields
 
@@ -45,3 +45,14 @@ A tag needs both pairs of brackets. If one is missing, Clio does not recognize t
 One template has this problem: Letter to Client regarding Retainer Replenishment, where `<< Firm.Email` has no closing brackets.
 
 **Correction:** close the tag. In this letter the tag sits in the old contact details at the top of the page, which the [current letterhead](letterhead.md) replaces.
+
+## Empty slots
+
+When a tag or a typed value is deleted and nothing takes its place, the sentence keeps the gap. The audit looks for the two marks such a gap leaves in plain text: a comma followed by another comma, as in `the Petitioner, , by and through`, and two spaces where a name was, as in `Sheriff of  County`.
+
+| Template | Where | Uses |
+| --- | --- | ---: |
+| Notice of Parentage | The sheriff's county | 2 |
+| Petition to Appoint GAL | The petitioner's name, in three places, and the caption's circuit | 4 |
+
+**Correction:** in the Petition to Appoint GAL, the tags and the caption every other pleading uses. In the Notice of Parentage, the county where the person served lives.
