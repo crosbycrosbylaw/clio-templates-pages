@@ -6,7 +6,7 @@ These rules find values typed into a template that print the same in every docum
 
 ## Counties
 
-A county typed as text prints the same county on every matter. The audit reports *Winnebago County* typed as plain text: 6 findings in 6 templates. A seventh, in Parenting Plan (With Chart), stands, because it is part of the relocation statute's own list of counties.
+A county typed as text prints the same county on every matter. The audit reports any county typed as plain text, as *Winnebago County* or *County of Winnebago*: 6 findings in 6 templates, all of them Winnebago. One more, *Will County* in Parenting Plan (With Chart), stands, because it is part of the relocation statute's own list of counties. A highlighted county is left to the [placeholder rule](placeholders.md), and a county in a notary venue to the rule below.
 
 **Correction:**
 

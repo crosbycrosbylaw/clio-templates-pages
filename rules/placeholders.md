@@ -31,7 +31,7 @@ An instruction tells staff what to do with the text around it. It is highlighted
 | `[ CHOICE : name ]` `[ WHEN : case ]` … `[ OTHERWISE ]` … `[ END : name ]` | Keep the passage for the case that applies, and delete the others |
 | `[ NOTE : … ]` | Read the note to staff |
 
-Each section closes with `END` and the name it opened with, so the end of a section is clear even when one sits inside another. `WHEN` and `OTHERWISE` appear only inside a `CHOICE`, and `OTHERWISE`, the passage for every other case, comes last. Instructions are deleted, with any passages not kept, before a document is finished.
+Each section closes with `END` and the name it opened with, so the end of a section is clear even when one sits inside another. `WHEN` and `OTHERWISE` appear only inside a `CHOICE`, and `OTHERWISE`, the passage for every other case, comes last.
 
 ## What the audit looks for
 

@@ -15,7 +15,7 @@ The audit works out the font and size of each piece of text as Word does, throug
 | A font other than Times New Roman | 12 | 67 | 0 |
 | A size other than 12 points, or a title in a size other than 14 | 45 | 230 | 9 |
 
-The current letterhead keeps its own font and size, and the audit does not check it. An old letterhead typed into the body of a page is checked: 32 of the font findings are the old letterhead in the four NOR letters, which goes when the [letterhead](letterhead.md) is replaced.
+A letterhead in a header or footer keeps its own font and size, and the audit does not check it. An old letterhead typed into the body of a page is checked: 32 of the font findings are the old letterhead in the four NOR letters, which goes when the [letterhead](letterhead.md) is replaced.
 
 ### Titles
 

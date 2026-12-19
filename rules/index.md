@@ -40,13 +40,12 @@ A separate check covers information on the matters themselves: whether each [cou
 
 ## Cleanup, the standard and accelerators
 
-The proposal has parts that the firm can accept separately:
+The proposal comes in two parts, which the firm can accept separately:
 
-- **Cleanup** removes what is wrong in the templates today, such as typed details, old letterheads and stray fonts.
-- **The standard** sets one way of doing each thing, such as one way of writing a placeholder, so that the templates stay consistent once they are clean.
-- **Accelerators** are calculated text that helps staff draft faster but is not itself final document text.
+- **Cleanup and the standard.** Cleanup removes what is wrong in the templates today, such as typed details, old letterheads and stray fonts. The standard sets one way of doing each thing, such as one way of writing a placeholder, so that the templates stay consistent once they are clean.
+- **Accelerators.** Calculated text that helps staff draft faster but is not itself final document text.
 
-The audit checks the cleanup and the standard. It has no checks for accelerators yet; those come with that part of the proposal.
+The audit checks the first part. It has no checks for accelerators yet; those come with that part of the proposal.
 
 ## Findings the firm lets stand
 
