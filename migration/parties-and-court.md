@@ -1,72 +1,67 @@
 ---
-title: Parties and court
+title: Parties and Court
+summary: Custom fields allocated for case party details and court information can be optimized using a different field type or derived from adjacent information, making their current fields obsolete.
+authors: [Zayn Ramdass, Claude Opus 5.5]
+date: 2026-12-21
 ---
 
-The tags in these tables are shown without their brackets and without the leading `Matter.`: `CustomField.OpposingCounsel.Name` stands for `<< Matter.CustomField.OpposingCounsel.Name >>`.
+## Opposing Counsel
 
-## Opposing counsel
+Opposing counsel is an entity, so its information is best held and accessed as a contact.
+The proposal replaces the open-text `Matter.CustomField.OpposingAttorney` with the `.Name` expansion from the `Matter.CustomField.OpposingCounsel` contact field.
 
-*Opposing Counsel* is a matter field that links to a contact, so one field provides the attorney's name, address and email address. It replaces an older field that held only a typed name.
+**Retires:** `Matter.CustomField.OpposingAttorney` (already deleted from Clio)
+**Changes:** `Matter.CustomField.OpposingAttorney` -> `Matter.CustomField.OpposingCounsel.Name`
 
-| Today | Becomes | Templates | Uses |
-| --- | --- | ---: | ---: |
-| `CustomField.OpposingAttorney` | `CustomField.OpposingCounsel.Name` | 1 | 2 |
+## Date of Birth
 
-**Retired:** the matter field *Opposing Attorney*, which has already been deleted from Clio. The template that still uses it is Judgment For Adoption.
+Dates of birth belong to people, so they're most appropriately accessed as properties of a contact.
+The proposal replaces the open text `[Contact].CustomField.DateOfBirth` with the native `[Contact].DateOfBirth`, which is typed and thus supports Clio's built-in datetime expansions (e.g. `.Verbose`).
 
-## Date of birth
+**Retires:** `[Contact].CustomField.DateOfBirth`
+**Changes:** `[Contact].CustomField.DateOfBirth` -> `[Contact].DateOfBirth` or `[Contact].DateOfBirth.Verbose`
 
-Clio has a built-in date of birth for every person. The firm's account also has a contact field called *Date of Birth* that holds the same information as typed text. No template uses the typed one.
+## County and Judicial Circuit
 
-**Retired:** the contact field *Date of Birth*. The built-in date stays.
+Court captions require the county that has jurisdiction over the case, as well as the circuit number that the jurisdiction falls under. Since legal practices are bounded by state lines, there are finite sets available for both of these values.
+The proposal replaces the open text `Matter.CustomField.Jurisdiction` with a new custom field (with the same name) re-typed as a dropdown list of the 102 IL counties. The `Matter.CustomField.JudicialCircuit` follows suit, replacing the open text field with a dropdown list of the 24 IL circuits (and Cook County, a special case).
 
-## County and judicial circuit
+> Both keep their names, so no fields are retired and no template changes are necessary beyond cleaning up usage of the already-deleted `Matter.CustomField.CourtCircuit`.
 
-Two matter fields print in court captions. *Jurisdiction* holds the county and appears in 55 templates. *Judicial Circuit* appears in 60.
+**Retires:** `Matter.CustomField.CourtCircuit` (already deleted from Clio)
+**Changes:** `Matter.CustomField.CourtCircuit` -> `Matter.CustomField.JudicialCircuit`
 
-| Field | Today | Becomes |
-| --- | --- | --- |
-| *Jurisdiction* | Typed text | Dropdown list of the 102 Illinois counties |
-| *Judicial Circuit* | Typed text | Dropdown list of the 24 numbered circuits and Cook County |
+### Lookup
 
-Both keep their names, so the templates that use them do not change. A dropdown prevents the spelling and matching errors that the [county and circuit check](../rules/matter-values.md) finds today.
+> The lookup table was last synced with the referenced courts list on December 9, 2026.
 
-Two probate templates use an older circuit field:
+In order to have the audit verify that matter counties match the expected circuit numbers, a registry was created to make the resolution reproducible.
+The lookup table follows the list from the [Illinois Courts](https://www.illinoiscourts.gov/courts/circuit-court/courts-circuit-court-chief-judges-and-administrative-staff/) webpage.
 
-| Today | Becomes | Templates | Uses |
-| --- | --- | ---: | ---: |
-| `CustomField.CourtCircuit` | `CustomField.JudicialCircuit` | 2 | 2 |
-
-**Retired:** the matter field *Court Circuit*, which has already been deleted from Clio.
-
-### Counties in each circuit
-
-The audit uses this list to check that a matter's circuit matches its county. It follows the [Illinois Courts list of chief judges](https://www.illinoiscourts.gov/courts/circuit-court/courts-circuit-court-chief-judges-and-administrative-staff/), read on December 9, 2026.
-
-| Circuit | Counties |
-| --- | --- |
-| 1st | Alexander, Jackson, Johnson, Massac, Pope, Pulaski, Saline, Union, Williamson |
-| 2nd | Crawford, Edwards, Franklin, Gallatin, Hamilton, Hardin, Jefferson, Lawrence, Richland, Wabash, Wayne, White |
-| 3rd | Bond, Madison |
-| 4th | Christian, Clay, Clinton, Effingham, Fayette, Jasper, Marion, Montgomery, Shelby |
-| 5th | Clark, Coles, Cumberland, Edgar, Vermilion |
-| 6th | Champaign, DeWitt, Douglas, Macon, Moultrie, Piatt |
-| 7th | Greene, Jersey, Macoupin, Morgan, Sangamon, Scott |
-| 8th | Adams, Brown, Calhoun, Cass, Mason, Menard, Pike, Schuyler |
-| 9th | Fulton, Hancock, Henderson, Knox, McDonough, Warren |
-| 10th | Marshall, Peoria, Putnam, Stark, Tazewell |
-| 11th | Ford, Livingston, Logan, McLean, Woodford |
-| 12th | Will |
-| 13th | Bureau, Grundy, LaSalle |
-| 14th | Henry, Mercer, Rock Island, Whiteside |
-| 15th | Carroll, Jo Daviess, Lee, Ogle, Stephenson |
-| 16th | Kane |
-| 17th | Boone, Winnebago |
-| 18th | DuPage |
-| 19th | Lake |
-| 20th | St. Clair |
-| 21st | Iroquois, Kankakee |
-| 22nd | McHenry |
-| 23rd | DeKalb, Kendall |
-| 24th | Monroe, Perry, Randolph, Washington |
-| Cook County | Cook |
+| Circuit       | Counties |
+|---------------|----------|
+| First         | Alexander, Jackson, Johnson, Massac, Pope, Pulaski, Saline, Union, Williamson |
+| Second        | Crawford, Edwards, Franklin, Gallatin, Hamilton, Hardin, Jefferson, Lawrence, Richland, Wabash, Wayne, White |
+| Third         | Bond, Madison |
+| Fourth        | Christian, Clay, Clinton, Effingham, Fayette, Jasper, Marion, Montgomery, Shelby |
+| Fifth         | Clark, Coles, Cumberland, Edgar, Vermilion |
+| Sixth         | Champaign, DeWitt, Douglas, Macon, Moultrie, Piatt |
+| Seventh       | Greene, Jersey, Macoupin, Morgan, Sangamon, Scott |
+| Eighth        | Adams, Brown, Calhoun, Cass, Mason, Menard, Pike, Schuyler |
+| Ninth         | Fulton, Hancock, Henderson, Knox, McDonough, Warren |
+| Tenth         | Marshall, Peoria, Putnam, Stark, Tazewell |
+| Eleventh      | Ford, Livingston, Logan, McLean, Woodford |
+| Twelfth       | Will     |
+| Thirteenth    | Bureau, Grundy, LaSalle |
+| Fourteenth    | Henry, Mercer, Rock Island, Whiteside |
+| Fifteenth     | Carroll, Jo Daviess, Lee, Ogle, Stephenson |
+| Sixteenth     | Kane     |
+| Seventeenth   | Boone, Winnebago |
+| Eighteenth    | DuPage   |
+| Nineteenth    | Lake     |
+| Twentieth     | St. Clair |
+| Twenty-first  | Iroquois, Kankakee |
+| Twenty-second | McHenry  |
+| Twenty-third  | DeKalb, Kendall |
+| Twenty-fourth | Monroe, Perry, Randolph, Washington |
+| Cook County   | Cook     |

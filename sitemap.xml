@@ -2,70 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/engines/</loc>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/methodology/audit/</loc>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/methodology/change/</loc>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/migration/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/migration/children/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/migration/firm-details/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/migration/parties-and-court/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/migration/staff-and-attorneys/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/outlook/</loc>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/outlook/accelerators/</loc>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/outlook/recommendations/</loc>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/calculated-fields/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/dates/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/formatting/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/letterhead/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/matter-values/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/merge-tags/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/placeholders/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/replaced-details/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/typed-values/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://crosbycrosbylaw.github.io/clio-templates-pages/rules/wording/</loc>
-         <lastmod>2026-12-19</lastmod>
+         <lastmod>2026-12-22</lastmod>
     </url>
 </urlset>

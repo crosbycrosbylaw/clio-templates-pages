@@ -1,5 +1,8 @@
 ---
 title: Overview
+summary: Fixing templates one at a time doesn't keep a library clean, so the proposal measures every template against one standard and corrects them together, in a way that can be repeated whenever the library changes.
+authors: [Zayn Ramdass]
+date: 2026-12-21
 ---
 
 ## The Problem
