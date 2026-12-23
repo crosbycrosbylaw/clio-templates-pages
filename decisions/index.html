@@ -84,7 +84,6 @@
     </style>
     <link href="../assets/_mkdocstrings.css" rel="stylesheet" />
     <link href="../css/site.css" rel="stylesheet" />
-    <link href="../assets/stylesheets/mkdocs_d2_plugin.css" rel="stylesheet" />
 
     
 
@@ -446,7 +445,7 @@
 <script>
     const updatedAt = document.getElementById("updated_at");
     if (updatedAt) {
-        const date = new Date('2026-12-23T00:08:43-06:00');
+        const date = new Date('2026-12-23T01:35:49-06:00');
         updatedAt.textContent = date.toLocaleDateString();
     }
 </script>
@@ -525,10 +524,6 @@
 <h3 id="county_and_circuit_lists">County and Circuit Lists<a class="headerlink" href="#county_and_circuit_lists" title="Permanent link">☍</a></h3>
 <p>Both fields print in the caption, and typing is the only way they go wrong. There are 102 counties and 24 numbered circuits, plus Cook County, so nobody needs to type a value that isn't on the list.</p>
 <p>Clio can't change a field from text to a list in place. The new fields are created beside the old ones, every matter's value is copied across, and the new fields then take the old names, so the templates print exactly what they print today.</p>
-<div class="admonition warning">
-<p class="admonition-title">One thing to confirm:</p>
-<p>Whether Clio lets a new field reuse a deleted field's name hasn't been tested. If it doesn't, the new fields get slightly different names, and the templates that use them are updated with the rest.</p>
-</div>
 <h2 id="recommendations">Recommendations<a class="headerlink" href="#recommendations" title="Permanent link">☍</a></h2>
 <p>These surfaced during the audit. None is required, but each is cheapest to settle while the templates are being changed.</p>
 <h3 id="venues_on_certifications">Venues on Certifications<a class="headerlink" href="#venues_on_certifications" title="Permanent link">☍</a></h3>
@@ -586,6 +581,96 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="agent_compensation">Agent Compensation<a class="headerlink" href="#agent_compensation" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should the property power of attorney print paragraph 5, on paying the agent, struck through?</p>
+<p>Paragraph 5 of <em>POA for Property</em> reads "My agent shall be entitled to reasonable compensation for services rendered as agent under this power of attorney." The form tells the client to strike it out if they don't want their agent paid. The template prints it already struck, so every client starts with that choice made for them.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What the client starts with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Print it unstruck</td>
+<td>The form's own wording; staff strike it when the client asks</td>
+</tr>
+<tr>
+<td>Mark it for staff</td>
+<td>An instruction to keep or strike it, so that someone asks each client</td>
+</tr>
+<tr>
+<td>Keep it struck</td>
+<td>An agent who isn't paid</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Meanwhile:</strong> it stays struck.</p>
+<h3 id="typed_amounts">Typed Amounts<a class="headerlink" href="#typed_amounts" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> are these amounts still right?</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Template</th>
+<th>Amount</th>
+<th>Why it's here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verified Petition for Attorney's Fees</td>
+<td>$300.00 per hour for attorneys</td>
+<td>The retainer agreements say $325.00</td>
+</tr>
+<tr>
+<td>Retainer Replenishment Receipt</td>
+<td>$2,500.00 toward a retainer of $3,500.00</td>
+<td>It may be the firm's usual amount, or left over from one client</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Meanwhile:</strong> both stay as typed.</p>
+<h3 id="pdf_forms">PDF Forms<a class="headerlink" href="#pdf_forms" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should two PDF forms become Word templates?</p>
+<p><em>Letter of Representation Pro Se Form</em> and <em>Tax Refund Payment Agreement</em> have merge tags in their text. Clio fills the tags in a Word template, but in these two it prints them as typed, such as <code>&lt;&lt;Matter.Client&gt;&gt;</code> where the client's name belongs.</p>
+<p><strong>Meanwhile:</strong> both stay as they are. Word versions are ready, so accepting them only means adding them to the set.</p>
+<h3 id="template_names">Template Names<a class="headerlink" href="#template_names" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should every template follow one naming standard?</p>
+<p>Clio lists the templates by name, and today's names follow no one pattern. Some start with the area of practice and most don't. Some use abbreviations, and a few say <em>template</em>. Several templates with general names, such as <em>Motion</em> and <em>Motion to Compel</em>, are written for a divorce case, and nothing in the name says so.</p>
+<p>The proposed standard is <strong>Area - Document - Variant</strong>. Templates for the same kind of matter then sit together in the list.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Divorce - Law Firm  Retainer Agreement</td>
+<td>Family - Retainer Agreement - Divorce</td>
+</tr>
+<tr>
+<td>Motion to Compel</td>
+<td>Family - Motion to Compel</td>
+</tr>
+<tr>
+<td>Petition to Appoint GAL</td>
+<td>Family - Petition to Appoint Guardian ad Litem</td>
+</tr>
+<tr>
+<td>POA Healthcare Clio template</td>
+<td>Estate Planning - Power of Attorney - Health Care</td>
+</tr>
+<tr>
+<td>Letter to Client regarding Outstanding Balance</td>
+<td>General - Letter to Client - Outstanding Balance</td>
+</tr>
+</tbody>
+</table></div>
+<p>A new name changes nothing inside a template. Staff would have to learn the new names once, and a proposed name is ready for each template.</p>
+<p><strong>Meanwhile:</strong> every name stays, apart from the two Parenting Plans above.</p>
 <h3 id="template_removals">Template Removals<a class="headerlink" href="#template_removals" title="Permanent link">☍</a></h3>
 <p><strong>Question:</strong> are there templates the firm no longer uses?</p>
 <p>The audit measures what the templates hold, not how often they're used, so it can't answer this one.</p>
@@ -770,6 +855,22 @@
             Parenting Plans
         </a>
         
+        <a href="#agent_compensation" data-active="false" data-depth="3">
+            Agent Compensation
+        </a>
+        
+        <a href="#typed_amounts" data-active="false" data-depth="3">
+            Typed Amounts
+        </a>
+        
+        <a href="#pdf_forms" data-active="false" data-depth="3">
+            PDF Forms
+        </a>
+        
+        <a href="#template_names" data-active="false" data-depth="3">
+            Template Names
+        </a>
+        
         <a href="#template_removals" data-active="false" data-depth="3">
             Template Removals
         </a>
@@ -826,9 +927,6 @@
     
     <script integrity="sha384-Oi13RhLSSgEpSmRyDbfsfmU5N1KzT7IBoQqMenKZoi1Mu+0mCDcF1mKtSZw3cd80" src="../js/mkdocstrings.js"></script>
     
-    
-    <script integrity="sha384-rPk5N1h70rv6ztd86UBQ14H17tD0d/MVi4mzOmieyoRHV5lbqGdg+O/IfTivzm/G" src="../js/socket.io.min.js"></script>
-<script integrity="sha384-5H5Z+a/mJwVaYaE9Vg0r1v0Sp+AM09zccLz1lSolwEPwb43iQX7dJaYwd4uwCpVD" src="../js/codexec.js"></script>
     
     <script type="speculationrules">
 {
