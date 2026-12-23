@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <script>
+        const base_url = (new URL("..", window.location)).href.replace(/\/+$/, ""); /* for search plugin notably */
+    </script>
+    <script integrity="sha384-m6cZ+Whl1ci89lidlu8DH4C+sZLNOYBvImtjUIhUK+iaNffXhqtbYgBVuuPfRsa0" src="../js/dark.js"></script>
+
+
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+
+    
+    
+
+
+<title>Clio Changes</title>
+
+
+
+
+
+
+
+<meta name="author" content="Zayn Ramdass">
+
+
+
+<link rel="canonical" href="https://crosbycrosbylaw.github.io/clio-templates-pages/clio-changes/">
+
+
+<!-- Open Graph (Facebook, LinkedIn) -->
+
+<meta property="og:title" content="Clio Changes">
+
+
+
+
+
+<meta property="og:url" content="https://crosbycrosbylaw.github.io/clio-templates-pages/clio-changes/">
+
+
+
+
+
+
+<!-- Twitter Card -->
+
+<meta name="twitter:title" content="Clio Changes">
+
+
+
+
+
+
+<!-- JSON-LD Structured Data -->
+
+
+
+    
+    <link href="../img/scale.svg" rel="icon" />
+
+    <link href="../css/base.css" rel="stylesheet" />
+    <link href="../css/geist.css" rel="stylesheet" />
+
+    
+    
+
+<link id="pygments-light" rel="stylesheet"
+    href="../css/pygments/shadcn-light.css">
+<link id="pygments-dark" rel="stylesheet"
+    href="../css/pygments/github-dark.css"
+    media="(prefers-color-scheme: dark)">
+
+
+    
+
+    <style>
+        :root {
+            --theme-accent: #457778;
+        }
+    </style>
+    <link href="../assets/_mkdocstrings.css" rel="stylesheet" />
+    <link href="../css/site.css" rel="stylesheet" />
+    <link href="../assets/stylesheets/mkdocs_d2_plugin.css" rel="stylesheet" />
+
+    
+
+    <script integrity="sha384-2hn3q9jeDV70Gb3DuyWPKgeRxkowIjEpcHeOXSvWCEq2uHJHvXiVer7rbM8HYzYz"
+        src="../js/callbacks.js"></script>
+    <script defer="" integrity="sha384-ljmRPFWw/c4kKFaKY5DIe8bgppHI9VBBrg7WZa8UPd23U9dEFesxZ1Ng8Hzjq2WB"
+        src="../js/toc.js"></script>
+
+    
+
+    
+    <script integrity="sha384-F07Cpw5v8spSU0H113F33m2NQQ/o6GqPTnTjf45ssG4Q6q58ZwhxBiQtIaqvnSpR" src="../js/echarts.min.js"></script>
+<script integrity="sha384-z2nBxqjQr+3NoeDZBkvio6wHbU1KSPkNxT3AYgdsIm+PQAz5Lp3Oj9twImKNn6NW" src="../js/echarts-style.js"></script>
+    
+
+    
+
+    
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("a.headerlink").forEach(function (link) {
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+
+                // Build the full URL with the anchor fragment
+                const url = window.location.origin + window.location.pathname + this.getAttribute("href");
+
+                navigator.clipboard.writeText(url).then(function () {
+                    // Optional: brief visual feedback
+                });
+            });
+        });
+    });
+</script>
+    
+
+    
+    
+</head>
+
+<body
+    class="text-foreground group/body overscroll-none font-sans antialiased [--footer-height:calc(var(--spacing)*14)] [--header-height:calc(var(--spacing)*14)] lg:[--header-height:calc(var(--spacing)*16)] xl:[--footer-height:calc(var(--spacing)*24)] theme-default">
+    <div class="bg-background relative z-10 flex min-h-svh flex-col" id="inner-body">
+        <header class="bg-background sticky top-0 z-50 w-full" view-transition-name="header">
+    <div class="container-wrapper 3xl:fixed:px-0 px-6">
+        <div class="3xl:fixed:container flex h-(--header-height) items-center gap-2 **:data-[slot=separator]:!h-4">
+            <button id="burger-button" data-slot="popover-trigger" onclick="onMobileMenuButtonClick(event)" class="group"
+    
+    type="button" aria-haspopup="dialog" data-state="closed">
+    <div class="relative flex h-8 w-4 items-center justify-center">
+        <div class="relative size-4">
+            <!-- 16px x 16px -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="0" x2="16" y1="5" y2="5"
+                    class="group-data-[state=open]:translate-y-[2.25px] group-data-[state=open]:-translate-x-[2.25px] group-data-[state=open]:rotate-45 transition-all duration-300 origin-center" />
+                <line x1="0" x2="16" y1="11" y2="11"
+                    class="group-data-[state=open]:-translate-y-[2.25px] group-data-[state=open]:-translate-x-[2.25px] group-data-[state=open]:-rotate-45 transition-all duration-300 origin-center" />
+            </svg>
+        </div>
+
+        <span class="sr-only">Toggle Menu</span>
+    </div>
+    <span class="flex h-8 items-center text-lg leading-none font-medium">Menu</span>
+</button>
+            <a data-slot="button" class="button ghost gap-2 hidden lg:flex"
+    
+    href="https://crosbycrosbylaw.github.io/clio-templates-pages/">
+    <span class="flex flex-row justify-center items-center">
+        
+
+<svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48 48 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0q1.515.215 3 .52m-3-.52l2.62 10.726c.122.499-.106 1.028-.589 1.202a6 6 0 0 1-2.031.352a6 6 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202zm-16.5.52q1.485-.305 3-.52m0 0l2.62 10.726c.122.499-.106 1.028-.589 1.202a6 6 0 0 1-2.031.352a6 6 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202z"/></svg>
+
+
+    </span>
+
+    
+    <h1>Proposal: Clio Template cleanup</h1>
+    
+</a>
+            
+            <nav class="items-center gap-0.5 hidden lg:flex">
+    
+    
+    
+    
+    <a class="ghost button" href="..">
+        Proposal
+    </a>
+    
+    
+    
+    
+    
+    <a class="ghost button" href="../audit/">
+        Audit
+    </a>
+    
+    
+</nav>
+            
+            <div class="ml-auto flex items-center gap-2 md:flex-1 md:justify-end">
+                <div class="hidden w-full flex-1 md:flex md:w-auto md:flex-none">
+                    <div class="hidden w-full flex-1 md:flex md:w-auto md:flex-none">
+    <button onclick="onSearchBarClick(event)" data-slot="dialog-trigger" data-variant="outline" data-size="default"
+    class="search secondary" type="button" aria-haspopup="dialog" aria-controls="search-dialog" data-state="closed">
+    <span class="hidden lg:inline-flex">Search documentation...</span>
+    <span class="inline-flex lg:hidden">Search...</span>
+</button>
+</div>
+<dialog id="search-dialog" onclick="onSearchDialogClick(event)"
+    class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-background rounded-lg shadow-lg border overflow-hidden p-0">
+    <div class="w-lg gap-4">
+        <div class="flex h-full w-full flex-col overflow-hidden rounded-md bg-popover text-popover-foreground">
+            <div data-slot="command-input-wrapper" class="flex h-9 items-center gap-2 border-b px-3">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="lucide lucide-search size-4 shrink-0 opacity-50">
+    <circle cx="11" cy="11" r="8"></circle>
+    <path d="m21 21-4.3-4.3"></path>
+</svg>
+                <input data-slot="command-input"
+                    class="placeholder:text-muted-foreground flex h-10 w-full rounded-md bg-transparent py-3 text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50"
+                    placeholder="Search documentation..." cmdk-input="" autocomplete="off" autocorrect="off"
+                    spellcheck="false" aria-label="Search documentation" type="search" value=""
+                    oninput="onInputHandler(event)">
+            </div>
+        </div>
+        <div id="properdocs-search-results">
+            <!-- search results go there -->
+        </div>
+    </div>
+</dialog>
+<script>
+    document.removeEventListener("keydown", searchShortcutHandler);
+    document.addEventListener("keydown", searchShortcutHandler);
+</script>
+                </div>
+                
+                
+
+
+                
+
+                <div data-orientation="vertical" role="none" data-slot="separator"
+    class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
+</div>
+                <button class="ghost icon" title="Toggle layout" onclick="toggleLayout(event)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="lucide lucide-gallery-horizontal">
+    <path d="M2 3v18"></path>
+    <rect width="12" height="18" x="6" y="3" rx="2"></rect>
+    <path d="M22 3v18"></path>
+</svg>
+</button>
+                <div data-orientation="vertical" role="none" data-slot="separator"
+    class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
+</div>
+                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Toggle theme">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="size-4.5">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+    <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"></path>
+    <path d="M12 3l0 18"></path>
+    <path d="M12 9l4.65 -4.65"></path>
+    <path d="M12 14.3l7.37 -7.37"></path>
+    <path d="M12 19.6l8.85 -8.85"></path>
+</svg>
+</button>
+            </div>
+        </div>
+    </div>
+</header>
+        <main class="flex flex-1 flex-col">
+            <div class="container-wrapper flex flex-1 flex-col px-2">
+                <div class="group/sidebar-wrapper has-data-[variant=inset]:bg-sidebar flex w-full 3xl:fixed:container 3xl:fixed:px-3 min-h-min flex-1 items-start px-0 [--sidebar-width:220px] [--top-spacing:0] lg:grid lg:grid-cols-[var(--sidebar-width)_minmax(0,1fr)] lg:[--sidebar-width:240px] lg:[--top-spacing:calc(var(--spacing)*4)]"
+                    data-slot="sidebar-wrapper"
+                    style="--sidebar-width:calc(var(--spacing) * 72);--sidebar-width-icon:3rem;">
+                    <div class="w-(--sidebar-width) flex-col text-sidebar-foreground sticky top-[calc(var(--header-height)+0.6rem)] z-30 hidden max-h-[calc(100svh-10rem)] overscroll-none bg-transparent [--sidebar-menu-width:--spacing(56)] lg:flex"
+                        data-slot="sidebar">
+                        <div class="h-9"></div>
+                        <div
+                            class="absolute top-8 z-10 h-8 w-(--sidebar-menu-width) shrink-0 bg-gradient-to-b from-background via-background/80 to-background/50 blur-xs">
+                        </div>
+                        <div
+                            class="absolute top-12 right-2 bottom-0 hidden h-full w-px bg-gradient-to-b from-transparent via-border to-transparent lg:flex">
+                        </div>
+                        <div class="flex min-h-0 flex-1 flex-col gap-2 overflow-auto group-data-[collapsible=icon]:overflow-hidden mx-auto no-scrollbar w-(--sidebar-menu-width) overflow-x-hidden px-2"
+                            data-sidebar="content" data-slot="sidebar-content" view-transition-name="sidebar">
+                            
+
+
+
+
+
+
+
+
+
+
+
+<div data-slot="sidebar-group" data-sidebar="group" class="relative flex w-full min-w-0 flex-col p-2 pt-6">
+    <div data-slot="sidebar-group-content" data-sidebar="group-content" class="w-full text-sm">
+        <ul data-slot="sidebar-menu" data-sidebar="menu" class="flex w-full min-w-0 flex-col gap-0.5">
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href=".."
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Overview
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="true" data-sidebar="menu-button"
+        data-size="default" href="./"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Clio Changes
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../accelerators/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Accelerators
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../decisions/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Decisions
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../terms/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Terms
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+        </ul>
+    </div>
+</div>
+
+
+
+
+
+
+<div
+    class="sticky -bottom-1 z-10 h-16 shrink-0 bg-gradient-to-t from-background via-background/80 to-background/50 blur-xs">
+</div>
+
+                        </div>
+                    </div>
+                    <div class="h-full w-full">
+                        <div class="flex items-stretch text-[1.05rem] sm:text-[15px] xl:w-full" data-slot="docs">
+                            <div class="flex min-w-0 flex-1 flex-col">
+                                <div class="h-(--top-spacing) shrink-0"></div>
+                                
+                                
+                                <article class="w-full" view-transition-name="page">
+  <div class="flex flex-col gap-2">
+    <div class="flex flex-col gap-2">
+      <div id="page-header" class="flex items-start justify-between">
+        <h1 class="scroll-m-20 text-4xl font-semibold tracking-tight sm:text-3xl xl:text-4xl">
+          Clio Changes
+        </h1>
+        <div class="flex items-start gap-2">
+          
+          
+          <a id="previous-button" class="button secondary icon sm" href="..">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="tabler-icon tabler-icon-arrow-left">
+    <path d="M5 12l14 0"></path>
+    <path d="M5 12l6 6"></path>
+    <path d="M5 12l6 -6"></path>
+</svg>
+    <span class="sr-only">Previous</span>
+</a>
+          
+          
+          <a id="next-button" class="button secondary icon sm" href="../accelerators/">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="tabler-icon tabler-icon-arrow-right">
+    <path d="M5 12l14 0"></path>
+    <path d="M13 18l6 -6"></path>
+    <path d="M13 6l6 6"></path>
+</svg>
+    <span class="sr-only">Next</span>
+</a>
+          
+        </div>
+      </div>
+      
+      <p id="summary" class="text-muted-foreground text-[1.05rem] text-balance sm:text-base">
+        The standard keeps each detail in one place in Clio. This page lists every field that changes, what the templates use today, and what replaces it.
+      </p>
+      
+    </div>
+    <div class="flex justify-end items-center">
+      
+
+      
+      <div class="grow text-muted-foreground pt-4 flex flex-row justify-end items-center">
+    <span id="updated_at" class="text-sm opacity-50 hover:opacity-100 transition-opacity duration-200"
+        title="last update (local time)"></span>
+</div>
+
+<script>
+    const updatedAt = document.getElementById("updated_at");
+    if (updatedAt) {
+        const date = new Date('2026-12-23T00:10:26-06:00');
+        updatedAt.textContent = date.toLocaleDateString();
+    }
+</script>
+
+      
+    </div>
+  </div>
+  <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
+    <p>A template can only be as consistent as the information it reads. Today the same detail can be typed into a template, kept in a custom field, or read from a contact, so the proposal picks one source for each.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Change</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Adopt</strong></td>
+<td>Templates start using a <span class="hover-card-trigger">field<span class="hover-card">The place in Clio where a piece of information is kept, such as Judicial Circuit on a matter.</span></span> that Clio already has</td>
+</tr>
+<tr>
+<td><strong>Add</strong></td>
+<td>A new custom field is created, and templates start using it</td>
+</tr>
+<tr>
+<td><strong>Retire</strong></td>
+<td>Templates stop using a custom field, and it's removed from Clio</td>
+</tr>
+<tr>
+<td><strong>Convert</strong></td>
+<td>A custom field stays, but changes from typed text to a dropdown list</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition note">
+<p class="admonition-title">Reading the tables:</p>
+<p>Fields are written as they appear in a <span class="hover-card-trigger">merge tag<span class="hover-card">Text between double angle brackets, which Clio replaces with information from the matter.</span></span>. A <code>#</code> stands for the numbers 1 to 6, and <code>[Contact]</code> for any contact on a matter.</p>
+</div>
+<h2 id="firm">Firm<a class="headerlink" href="#firm" title="Permanent link">☍</a></h2>
+<p>The firm's own details are typed into nearly every template, so moving offices or changing a phone number means finding and editing each one by hand. Clio already has a tag for each detail, and a template that uses it is current as soon as Clio is.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Typed text</td>
+<td><code>Firm.Name</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Firm.Address</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Firm.Email</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Firm.Phone</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Firm.FaxNumber</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Firm.Website</code></td>
+<td>Adopt</td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary>What Clio prints for each tag today</summary>
+<p>These come from a document generated for the firm's test matter on December 21, 2026.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>What prints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;&lt; Firm.Name &gt;&gt;</code></td>
+<td>Crosby &amp; Crosby PC</td>
+</tr>
+<tr>
+<td><code>&lt;&lt; Firm.Address &gt;&gt;</code></td>
+<td>3815 N. Mulford Rd. #4<br>Rockford, Illinois 61114</td>
+</tr>
+<tr>
+<td><code>&lt;&lt; Firm.Phone &gt;&gt;</code></td>
+<td>(815) 367-6432</td>
+</tr>
+<tr>
+<td><code>&lt;&lt; Firm.Email &gt;&gt;</code></td>
+<td>eservice@crosbyandcrosbylaw.com</td>
+</tr>
+<tr>
+<td><code>&lt;&lt; Firm.Website &gt;&gt;</code></td>
+<td><code>https://www.crosbyandcrosbylaw.com/</code></td>
+</tr>
+<tr>
+<td><code>&lt;&lt; Firm.FaxNumber &gt;&gt;</code></td>
+<td>(217) 336-2403</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h3 id="templates_that_type_each_detail">Templates That Type Each Detail<a class="headerlink" href="#templates_that_type_each_detail" title="Permanent link">☍</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Note:</p>
+<p>Counts in this section were last updated December 21, 2026</p>
+</div>
+<p>Each bar counts the templates, out of 97, that type the detail in place of its tag. A template that types several details counts once for each of them.</p>
+<div class="echarts" id="gvhBW9" style="width:100%;height:170px;">
+<script defer="true" type="text/javascript">
+        const targetgvhBW9 = document.getElementById('gvhBW9');
+        const chartgvhBW9 = echarts.init(targetgvhBW9, 'shadcn', { renderer: 'svg' });
+        chartgvhBW9.setOption({"color":["#457778"],"aria":{"enabled":true},"tooltip":{},"grid":{"left":99,"right":48,"top":0,"bottom":0},"xAxis":{"type":"value","show":false},"yAxis":{"type":"category","inverse":true,"axisTick":{"show":false},"axisLine":{"show":false},"data":["Address","Name","Phone number","Email address","Website"]},"series":[{"name":"Templates","type":"bar","barWidth":16,"itemStyle":{"borderRadius":[0,4,4,0]},"label":{"show":true,"position":"right"},"data":[{"value":96,"label":{"formatter":"96"}},{"value":93,"label":{"formatter":"93"}},{"value":85,"label":{"formatter":"85"}},{"value":75,"label":{"formatter":"75"}},{"value":23,"label":{"formatter":"23"}}]}]});
+        window.addEventListener('resize', function() { chartgvhBW9.resize(); });
+        const observergvhBW9 = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    chartgvhBW9.resize();
+                    observergvhBW9.disconnect(); // Stop observing if you want a one-time trigger
+                }
+            });
+        });
+
+        observergvhBW9.observe(targetgvhBW9);
+        </script>
+</div>
+<details>
+<summary>The same counts as a table</summary>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Detail</th>
+<th>Templates</th>
+<th>Uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Address</td>
+<td>96</td>
+<td>114</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>93</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Phone number</td>
+<td>85</td>
+<td>91</td>
+</tr>
+<tr>
+<td>Email address</td>
+<td>75</td>
+<td>78</td>
+</tr>
+<tr>
+<td>Website</td>
+<td>23</td>
+<td>23</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<p>No template types the fax number today; the entry is there so that the audit catches it if one does.</p>
+<h3 id="what_readers_will_notice">What Readers Will Notice<a class="headerlink" href="#what_readers_will_notice" title="Permanent link">☍</a></h3>
+<ul>
+<li><strong>Name:</strong> "Crosby &amp; Crosby LLP" becomes "Crosby &amp; Crosby PC", always in the same capitals.</li>
+<li><strong>Address:</strong> 11 different spellings become one.</li>
+<li><strong>Website:</strong> the address includes <code>https://</code>.</li>
+</ul>
+<p>The <a href="../audit/checks/#letterhead">letterhead</a> is handled on its own, since it's replaced as a whole.</p>
+<h2 id="responsible_attorney">Responsible Attorney<a class="headerlink" href="#responsible_attorney" title="Permanent link">☍</a></h2>
+<p>An attorney's details belong on their Clio user profile. Typing them into a template prints the same attorney on every matter, and copying them into matter fields means keeping two records in step.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Typed text</td>
+<td><code>Matter.ResponsibleAttorney.Name</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Matter.ResponsibleAttorney.BarNumber</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td><code>Matter.ResponsibleAttorney.PhoneNumber</code></td>
+<td><code>Matter.ResponsibleAttorney.BarNumber</code></td>
+<td>Adopt</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.ResponsibleAttorneyArdc</code></td>
+<td><code>Matter.ResponsibleAttorney.BarNumber</code></td>
+<td>Adopt, retire</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Matter.ResponsibleAttorney.Email</code></td>
+<td>Adopt</td>
+</tr>
+</tbody>
+</table></div>
+<p>The name, bar number, and email address in a signature block change together, so a block can't pair one attorney's name with another's number.</p>
+<div class="admonition tip">
+<p class="admonition-title">Bar numbers are in place:</p>
+<p>Clio didn't always have a place for a bar number, so the firm kept ARDC numbers in the attorneys' phone number field, and 76 templates print that field on the ARDC line. Each attorney's bar number is now on their profile. Once no template uses the phone number fields, they're cleared.</p>
+</div>
+<h2 id="responsible_staff">Responsible Staff<a class="headerlink" href="#responsible_staff" title="Permanent link">☍</a></h2>
+<p>Paralegals are firm personnel, and most appropriately represented as users in Clio. Clio recently added <code>Matter.ResponsibleStaff</code>, a dropdown list of the firm's users, which allows the proposal to abandon the open text paralegal fields and read the same information from the user instead.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Matter.CustomField.ResponsibleParalegal</code></td>
+<td><code>Matter.ResponsibleStaff</code></td>
+<td>Adopt, retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.ResponsibleParalegalEmail</code></td>
+<td><code>Matter.ResponsibleStaff.Email</code></td>
+<td>Adopt, retire</td>
+</tr>
+<tr>
+<td>Typed text</td>
+<td><code>Matter.ResponsibleStaff.Email</code></td>
+<td>Adopt</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four letters also type a paralegal's name; each becomes <code>Matter.ResponsibleStaff.Name</code>, which prints whoever is responsible for the matter.</p>
+<h2 id="parties">Parties<a class="headerlink" href="#parties" title="Permanent link">☍</a></h2>
+<p>Opposing counsel is a person or a firm, so its information is best held as a contact. The same goes for dates of birth, which belong to people: Clio's own date of birth is a true date, so it can print in the firm's format.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Matter.CustomField.OpposingAttorney</code></td>
+<td><code>Matter.CustomField.OpposingCounsel.Name</code></td>
+<td>Adopt, retire</td>
+</tr>
+<tr>
+<td><code>[Contact].CustomField.DateOfBirth</code></td>
+<td><code>[Contact].DateOfBirth</code></td>
+<td>Retire</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="court">Court<a class="headerlink" href="#court" title="Permanent link">☍</a></h2>
+<p>Every caption prints a county and its judicial circuit. Both are typed by hand today, and both have a short, fixed set of right answers.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Matter.CustomField.CourtCircuit</code></td>
+<td><code>Matter.CustomField.JudicialCircuit</code></td>
+<td>Adopt, retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Jurisdiction</code></td>
+<td>A dropdown list of the 102 Illinois counties</td>
+<td>Convert</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.JudicialCircuit</code></td>
+<td>A dropdown list of the 24 circuits and Cook County</td>
+<td>Convert</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition info">
+<p class="admonition-title">The two dropdown lists are an enhancement:</p>
+<p>Both fields keep their names, so no template changes with them. The firm can accept or decline the lists apart from the rest; see <a href="../decisions/#enhancements">Decisions</a>.</p>
+</div>
+<details>
+<summary>The counties in each circuit</summary>
+<p>The list follows the <a href="https://www.illinoiscourts.gov/courts/circuit-court/courts-circuit-court-chief-judges-and-administrative-staff/">Illinois Courts</a> website as of December 9, 2026. The audit uses it to check that a matter's county and circuit agree.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Counties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td>Alexander, Jackson, Johnson, Massac, Pope, Pulaski, Saline, Union, Williamson</td>
+</tr>
+<tr>
+<td>Second</td>
+<td>Crawford, Edwards, Franklin, Gallatin, Hamilton, Hardin, Jefferson, Lawrence, Richland, Wabash, Wayne, White</td>
+</tr>
+<tr>
+<td>Third</td>
+<td>Bond, Madison</td>
+</tr>
+<tr>
+<td>Fourth</td>
+<td>Christian, Clay, Clinton, Effingham, Fayette, Jasper, Marion, Montgomery, Shelby</td>
+</tr>
+<tr>
+<td>Fifth</td>
+<td>Clark, Coles, Cumberland, Edgar, Vermilion</td>
+</tr>
+<tr>
+<td>Sixth</td>
+<td>Champaign, DeWitt, Douglas, Macon, Moultrie, Piatt</td>
+</tr>
+<tr>
+<td>Seventh</td>
+<td>Greene, Jersey, Macoupin, Morgan, Sangamon, Scott</td>
+</tr>
+<tr>
+<td>Eighth</td>
+<td>Adams, Brown, Calhoun, Cass, Mason, Menard, Pike, Schuyler</td>
+</tr>
+<tr>
+<td>Ninth</td>
+<td>Fulton, Hancock, Henderson, Knox, McDonough, Warren</td>
+</tr>
+<tr>
+<td>Tenth</td>
+<td>Marshall, Peoria, Putnam, Stark, Tazewell</td>
+</tr>
+<tr>
+<td>Eleventh</td>
+<td>Ford, Livingston, Logan, McLean, Woodford</td>
+</tr>
+<tr>
+<td>Twelfth</td>
+<td>Will</td>
+</tr>
+<tr>
+<td>Thirteenth</td>
+<td>Bureau, Grundy, LaSalle</td>
+</tr>
+<tr>
+<td>Fourteenth</td>
+<td>Henry, Mercer, Rock Island, Whiteside</td>
+</tr>
+<tr>
+<td>Fifteenth</td>
+<td>Carroll, Jo Daviess, Lee, Ogle, Stephenson</td>
+</tr>
+<tr>
+<td>Sixteenth</td>
+<td>Kane</td>
+</tr>
+<tr>
+<td>Seventeenth</td>
+<td>Boone, Winnebago</td>
+</tr>
+<tr>
+<td>Eighteenth</td>
+<td>DuPage</td>
+</tr>
+<tr>
+<td>Nineteenth</td>
+<td>Lake</td>
+</tr>
+<tr>
+<td>Twentieth</td>
+<td>St. Clair</td>
+</tr>
+<tr>
+<td>Twenty-first</td>
+<td>Iroquois, Kankakee</td>
+</tr>
+<tr>
+<td>Twenty-second</td>
+<td>McHenry</td>
+</tr>
+<tr>
+<td>Twenty-third</td>
+<td>DeKalb, Kendall</td>
+</tr>
+<tr>
+<td>Twenty-fourth</td>
+<td>Monroe, Perry, Randolph, Washington</td>
+</tr>
+<tr>
+<td>Cook County</td>
+<td>Cook</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h2 id="children">Children<a class="headerlink" href="#children" title="Permanent link">☍</a></h2>
+<p>Children are recorded in two ways today, and neither works for every matter. The <code>MinorChild</code> contacts can't hold an adult child without being wrong, while the <code>Child</code> text fields store a name, a date of birth, initials, and sex one at a time. The proposal replaces both with six <code>Child</code> contacts, whether the child is a minor or not.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Today</th>
+<th>Proposed</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Matter.CustomField.MinorChild#</code></td>
+<td><code>Matter.CustomField.Child#</code></td>
+<td>Add, retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Child#Name</code></td>
+<td><code>Matter.CustomField.Child#.Name</code></td>
+<td>Retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Child#DoB</code></td>
+<td><code>Matter.CustomField.Child#.DateOfBirth</code></td>
+<td>Retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Child#Initials</code></td>
+<td><code>Matter.CustomField.Child#.CustomField.Initials</code></td>
+<td>Retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Child#Sex</code></td>
+<td><code>Matter.CustomField.Child#.CustomField.Sex</code></td>
+<td>Retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Child#Age</code></td>
+<td>Calculated from the date of birth</td>
+<td>Retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.NumberofChildren</code></td>
+<td>Counted from the children on the matter</td>
+<td>Retire</td>
+</tr>
+<tr>
+<td><code>Matter.CustomField.Children</code></td>
+<td>Known from the children on the matter</td>
+<td>Retire</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ages_counts_and_minors">Ages, Counts, and Minors<a class="headerlink" href="#ages_counts_and_minors" title="Permanent link">☍</a></h3>
+<p>Once each child is a contact with a date of birth, the document can work out the rest itself: how old each child is, how many there are, and whether to print <em>child</em> or <em>children</em>. Where a template speaks of all the children, it includes everyone; where it speaks of <strong>minor</strong> children, it counts and lists only those under 18.</p>
+<p>Take a matter with two minor children and one adult child, in a template that lists the minor children:</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th>What prints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Today</strong></td>
+<td>The parties have three (3) minor children, namely X.Y., born June 6, 2003; B.B., born March 4, 2015; F.F., born July 9, 2018; , born ; , born ; and , born .</td>
+</tr>
+<tr>
+<td><strong>Proposed</strong></td>
+<td>The parties have two (2) minor children, namely B.B., born March 4, 2015; and F.F., born July 9, 2018.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Today, staff work out which children the clause means, delete the empty places, and repair the grammar by hand.</p>
+<div class="admonition warning">
+<p class="admonition-title">When information is missing:</p>
+<p>A child with no date of birth is treated as a minor, <code>[BIRTHDATE]</code> prints in place of the date, and the wording is highlighted for staff to check. When a matter has no minor children on it, the placeholders stay, since a document about minor children implies there's more to record.</p>
+</div>
+<details>
+<summary>The 12 templates with wording about minor children</summary>
+<ul>
+<li>Judgment of Dissolution of Marriage</li>
+<li>Letter to Guardian ad-Litem regarding Appointment to Case</li>
+<li>Marital Settlement Agreement - with Children, in its Minor Children section</li>
+<li>Motion</li>
+<li>Motion for Finding of Abuse of Allocated Parenting Time</li>
+<li>Parenting Plan, whose table of children also gains a sixth line</li>
+<li>Petition For Temporary and Permanent Relief</li>
+<li>Petition For Temporary and Permanent Relief - Job Search</li>
+<li>Petition for Dissolution of Marriage - with Children, which also has wording about all the children</li>
+<li>Petition for Temporary Allocation of Parenting Time</li>
+<li>Petition for Temporary Child Support and Maintenance</li>
+<li>Petition for Temporary Sole and Exclusive Possession of the Marital Residence</li>
+</ul>
+</details>
+<h2 id="what_has_to_be_filled_in_first">What Has to Be Filled In First<a class="headerlink" href="#what_has_to_be_filled_in_first" title="Permanent link">☍</a></h2>
+<p>A new tag prints nothing until its field has a value, so these come before the templates change.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What it needs</th>
+<th>Ready</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attorney's bar number</td>
+<td>The number on each attorney's user profile</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Responsible staff</td>
+<td>A staff member assigned on each matter</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Opposing counsel</td>
+<td>The <em>Opposing Counsel</em> contact on each matter that has one</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Child contacts</td>
+<td>A contact for each child, linked to the matter, with date of birth, initials, and sex</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+  </div>
+</article>
+                                <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
+    
+    <a class="button secondary" href="..">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="tabler-icon tabler-icon-arrow-left">
+    <path d="M5 12l14 0"></path>
+    <path d="M5 12l6 6"></path>
+    <path d="M5 12l6 -6"></path>
+</svg>
+    <span class="max-[500px]:hidden truncate">Overview</span>
+</a>
+    
+    
+    <a class="button secondary" href="../accelerators/">
+    <span class="max-[500px]:hidden truncate">Accelerators</span>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="tabler-icon tabler-icon-arrow-right">
+    <path d="M5 12l14 0"></path>
+    <path d="M13 18l6 -6"></path>
+    <path d="M13 6l6 6"></path>
+</svg>
+</a>
+    
+</div>
+                                
+                                
+                            </div>
+                            
+                            <dialog id="bottom-sidebar" onclick="onBottomSidebarDialogClick(event)" class="bg-transparent"
+    style="position: fixed; left: 0px; top: 0px; transform: translate(0px, 58px); min-width: max-content; --radix-popper-transform-origin: 0% 0px; will-change: transform; z-index: 50; --radix-popper-available-width: 504px; --radix-popper-available-height: 857px; --radix-popper-anchor-width: 72.94999694824219px; --radix-popper-anchor-height: 32px;">
+    <div data-side="bottom" data-align="start" data-state="open" role="dialog" data-slot="popover-content"
+        class="text-popover-foreground data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 z-50 origin-(--radix-popover-content-transform-origin) border outline-hidden bg-background/90 no-scrollbar h-(--radix-popper-available-height) w-(--radix-popper-available-width) overflow-y-auto rounded-none border-none p-0 shadow-none backdrop-blur duration-100"
+        style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height);"
+        tabindex="-1">
+        <div class="flex flex-col gap-12 overflow-auto px-6 py-6">
+            
+            
+            
+
+            
+
+            
+            <div class="flex flex-col gap-8">
+                
+                <div class="flex flex-col gap-4">
+                    <div class="text-muted-foreground text-sm font-medium">Proposal</div>
+                    
+                    <div class="flex flex-col gap-3">
+                        
+                        <a class="text-2xl font-medium" href="..">
+                            
+                            Overview
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="./">
+                            
+                            Clio Changes
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../accelerators/">
+                            
+                            Accelerators
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../decisions/">
+                            
+                            Decisions
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../terms/">
+                            
+                            Terms
+                            
+                        </a>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="flex flex-col gap-4">
+                    <div class="text-muted-foreground text-sm font-medium">Audit</div>
+                    
+                    <div class="flex flex-col gap-3">
+                        
+                        <a class="text-2xl font-medium" href="../audit/">
+                            
+                            How It Works
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../audit/checks/">
+                            
+                            What It Checks
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../audit/results/">
+                            
+                            Results
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../audit/reference/">
+                            
+                            Reference
+                            
+                        </a>
+                        
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+            
+
+        </div>
+    </div>
+</dialog>
+                            <div
+                                class="sticky top-[calc(var(--header-height)+1px)] ml-auto hidden h-[calc(100svh-var(--header-height)-var(--footer-height))] w-72 flex-col gap-4 overflow-hidden overscroll-none pb-8 xl:flex">
+                                <div class="h-(--top-spacing) shrink-0"></div>
+                                
+                                
+                                <div id="toc" view-transition-name="toc" class="no-scrollbar overflow-y-auto px-8">
+    <div class="flex flex-col gap-2 p-4 pt-0 text-sm">
+        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">On This Page</p>
+        
+        
+        
+        
+        <a href="#firm" data-active="false" data-depth="2">
+            Firm
+        </a>
+        
+        
+        <a href="#templates_that_type_each_detail" data-active="false" data-depth="3">
+            Templates That Type Each Detail
+        </a>
+        
+        <a href="#what_readers_will_notice" data-active="false" data-depth="3">
+            What Readers Will Notice
+        </a>
+        
+        
+
+        
+        <a href="#responsible_attorney" data-active="false" data-depth="2">
+            Responsible Attorney
+        </a>
+        
+
+        
+        <a href="#responsible_staff" data-active="false" data-depth="2">
+            Responsible Staff
+        </a>
+        
+
+        
+        <a href="#parties" data-active="false" data-depth="2">
+            Parties
+        </a>
+        
+
+        
+        <a href="#court" data-active="false" data-depth="2">
+            Court
+        </a>
+        
+
+        
+        <a href="#children" data-active="false" data-depth="2">
+            Children
+        </a>
+        
+        
+        <a href="#ages_counts_and_minors" data-active="false" data-depth="3">
+            Ages, Counts, and Minors
+        </a>
+        
+        
+
+        
+        <a href="#what_has_to_be_filled_in_first" data-active="false" data-depth="2">
+            What Has to Be Filled In First
+        </a>
+        
+
+        
+        
+        
+        
+
+    </div>
+    <div class="h-12"></div>
+
+</div>
+                                
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer view-transition-name="footer"
+    class="group-has-[.section-soft]/body:bg-surface/40 3xl:fixed:bg-transparent dark:bg-transparent">
+    <div class="container-wrapper px-4 xl:px-6">
+        <div class="flex h-(--footer-height) items-center justify-between">
+            <div class="text-muted-foreground w-full text-center text-xs leading-loose sm:text-sm">
+                
+                Built by<!-- --> <span>Zayn Ramdass</span> &mdash;
+                
+                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> provided by
+                <a href="https://github.com/asiffer">@asiffer</a>
+            </div>
+        </div>
+    </div>
+</footer>
+    </div>
+     
+
+<script src="../search/main.js"></script>
+
+
+    
+
+    <script integrity="sha384-JLNLRFGzvOp0up707XKgSnAjjt1w5BF/+lbeLQvlf6mNwf0m89IXFdpNAk4t6Hcs"
+        src="../js/copy-button.js"></script>
+    <script integrity="sha384-JBx6cBEiyhK1KPwZgBHiI6GDaAmvlOxMQFyWAZTEpW5Ifo5XQ2LBcJ61GVOumwF1"
+        src="../js/sidebar.js"></script>
+    <script integrity="sha384-fNURFMRt0p/HqXnQnV4+CT9dX1GiU5F0fC3pFbg7gfoANytoUMErSW7suWSBkSuF"
+        src="../js/slider.js"></script>
+    <script>updatePygmentsStylesheet();</script>
+    
+    
+    <script integrity="sha384-Oi13RhLSSgEpSmRyDbfsfmU5N1KzT7IBoQqMenKZoi1Mu+0mCDcF1mKtSZw3cd80" src="../js/mkdocstrings.js"></script>
+    
+    
+    <script integrity="sha384-rPk5N1h70rv6ztd86UBQ14H17tD0d/MVi4mzOmieyoRHV5lbqGdg+O/IfTivzm/G" src="../js/socket.io.min.js"></script>
+<script integrity="sha384-5H5Z+a/mJwVaYaE9Vg0r1v0Sp+AM09zccLz1lSolwEPwb43iQX7dJaYwd4uwCpVD" src="../js/codexec.js"></script>
+    
+    <script type="speculationrules">
+{
+  "prerender": [
+    {
+      "where": {
+          "selector_matches": ["#next-button", "#previous-button"]
+      }
+    }
+  ]
+}
+</script>
+</body>
+
+</html>

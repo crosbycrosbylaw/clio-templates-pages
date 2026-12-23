@@ -1,0 +1,21 @@
+/* The firm's website sets its headings in a serif face. */
+article h1, article h2 { font-family: ui-serif, "New York", Georgia, "Times New Roman", serif; }
+/* The theme keeps every table cell on one line, which pushes the last columns out of view. */
+article table tbody tr td { white-space: normal; }
+/* Merge tags stay whole: wrap at their spaces, never inside a name. Small enough that the longest pair fits. */
+article table tbody tr td code { white-space: normal; overflow-wrap: normal; word-break: normal; font-size: .7rem; padding-inline: .2rem; }
+/* In a sentence, a merge tag moves to the next line whole. */
+article p code { display: inline-block; }
+/* The theme's scrolling wrapper cuts off a hover card inside a table; phones keep the scroll. */
+@media (min-width: 768px) { article .typography .table-wrapper { overflow: visible; } }
+/* ECharts picks its text colors once, for a light page. */
+article .echarts svg text { fill: var(--foreground) !important; stroke: none !important; }
+/* The row of headline numbers on the Overview. */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin: 1.25rem 0; }
+.stats > div { border: 1px solid var(--border); border-top: 3px solid #457778; border-radius: .5rem; padding: .9rem 1rem; }
+.stats strong { display: block; font-size: 1.75rem; line-height: 1.2; font-weight: 600; }
+.stats span { font-size: .875rem; color: var(--muted-foreground); }
+/* On a phone, the site's name pushes the page past the edge, and so can a hover card, which needs a pointer anyway. */
+@media (max-width: 767px) {
+  header a[data-slot="button"] h1, .hover-card { display: none; }
+}

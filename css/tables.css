@@ -1,4 +1,0 @@
-/* The theme keeps every table cell on one line, which pushes the last columns out of view. */
-article table tbody tr td { white-space: normal; }
-/* Merge tags stay whole: wrap at their spaces, never inside a name. */
-article table tbody tr td code { white-space: normal; overflow-wrap: normal; word-break: normal; }
