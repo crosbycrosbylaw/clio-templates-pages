@@ -429,7 +429,7 @@
       </div>
       
       <p id="summary" class="text-muted-foreground text-[1.05rem] text-balance sm:text-base">
-        An accelerator is calculated text that shortens what staff fill in without finishing it for them. Accelerators are an enhancement, so the firm can accept the standard without them.
+        An accelerator shortens what staff fill in without finishing it for them. An automatic section goes further and decides whether it prints. Both are enhancements, so the firm can accept the standard without them.
       </p>
       
     </div>
@@ -445,7 +445,7 @@
 <script>
     const updatedAt = document.getElementById("updated_at");
     if (updatedAt) {
-        const date = new Date('2026-12-23T00:08:43-06:00');
+        const date = new Date('2026-12-29T18:50:21-06:00');
         updatedAt.textContent = date.toLocaleDateString();
     }
 </script>
@@ -454,8 +454,12 @@
     </div>
   </div>
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
-    <p>Some of the text in a document can be worked out from what's on the matter. Where the result is final, such as a child's age, it's part of the <a href="../decisions/#standard">Standard</a>. Where staff still read and finish it, it's an accelerator.</p>
-<h2 id="what_they_do">What They Do<a class="headerlink" href="#what_they_do" title="Permanent link">☍</a></h2>
+    <p>Some of the text in a document can be worked out from what's on the matter. Where the result is final, such as a child's age, it's part of the <a href="../decisions/#standard">Standard</a>. The rest is an enhancement, in two kinds that the firm can accept or decline apart from each other:</p>
+<ul>
+<li><strong>An accelerator</strong> shortens what staff fill in. Staff still read and finish it.</li>
+<li><strong>An automatic section</strong> keeps or deletes itself by what a field in Clio holds. When the field is blank, most of them leave the choice to staff, but two print nothing, <a href="#automatic_sections">and nobody sees what was left out</a>.</li>
+</ul>
+<h2 id="accelerators">Accelerators<a class="headerlink" href="#accelerators" title="Permanent link">☍</a></h2>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
@@ -482,8 +486,8 @@
 </tr>
 </tbody>
 </table></div>
-<p>Staff always review the result. A checkbox in particular is only ever partly pre-filled: of the 76 on the proposed Parenting Plan, the matter can answer 6, and the other 70 record what the parties agree or the court finds.</p>
-<h2 id="county_of_residence">County of Residence<a class="headerlink" href="#county_of_residence" title="Permanent link">☍</a></h2>
+<p>Staff review the result of each one. A checkbox in particular is only ever partly pre-filled: of the 76 on the proposed Parenting Plan, the matter can answer 6, and the other 70 record what the parties agree or the court finds.</p>
+<h3 id="county_of_residence">County of Residence<a class="headerlink" href="#county_of_residence" title="Permanent link">☍</a></h3>
 <p>Four templates print the county a party lives in, which Clio doesn't record. Most ZIP codes sit in one county, but some are shared, so the accelerator only prints a county on its own when the ZIP code and city leave no doubt.</p>
 <p>A table of the 100 ZIP codes in and around Winnebago County was checked against the petitioners and respondents on the firm's matters:</p>
 <div class="admonition warning">
@@ -520,8 +524,62 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="automatic_sections">Automatic Sections<a class="headerlink" href="#automatic_sections" title="Permanent link">☍</a></h2>
+<p>Some sections belong in a document only on some matters. In the corrected templates each one sits between two markers, such as <code>[ IF : guardian ad litem ]</code> and <code>[ END : guardian ad litem ]</code>, and staff keep or delete what's between them. Where a field in Clio holds the answer, the section can keep or delete itself.</p>
+<div class="admonition warning">
+<p class="admonition-title">Note:</p>
+<p>Counts in this section were last updated December 23, 2026</p>
+</div>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Where</th>
+<th>What it reads</th>
+<th>When that's blank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Guardian ad litem</td>
+<td>5 templates</td>
+<td>The guardian ad litem on the matter</td>
+<td><strong>Prints nothing</strong></td>
+</tr>
+<tr>
+<td>Zoom hearing</td>
+<td>3 templates</td>
+<td>The Zoom meeting ID on the judge's contact</td>
+<td><strong>Prints nothing</strong></td>
+</tr>
+<tr>
+<td>Opposing counsel</td>
+<td>10 templates</td>
+<td>The opposing counsel on the matter</td>
+<td>The markers stay for staff</td>
+</tr>
+<tr>
+<td>Minor children</td>
+<td>4 templates</td>
+<td>The children on the matter</td>
+<td>The markers stay for staff</td>
+</tr>
+<tr>
+<td>Winnebago County hearing</td>
+<td>1 template</td>
+<td>The matter's county</td>
+<td>The markers stay for staff</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition warning">
+<p class="admonition-title">Nobody sees what was left out:</p>
+<p>When the guardian ad litem or the Zoom meeting ID is blank in Clio, its section prints nothing, and nothing on the page says so. If a matter has a guardian ad litem whom nobody entered, the document goes out without them, and staff reviewing it have no sign that anything is missing.</p>
+</div>
+<p>A blank can't say whether there isn't one or nobody entered it. Of 144 open or pending family matters, 46 name a guardian ad litem, and Clio can't tell which of the other 98 should. Of the 118 that name a judge, 112 have a Zoom meeting ID on the judge's contact.</p>
+<p>The same choice covers two placeholders, the date of an accident and the address of the marital residence. Each prints from Clio when it's filled in, and stays a placeholder when it isn't.</p>
 <h2 id="what_they_depend_on">What They Depend On<a class="headerlink" href="#what_they_depend_on" title="Permanent link">☍</a></h2>
-<p>An accelerator can only use what's recorded on the matter. Where the information is complete it does more of the work; where it's missing, the placeholder stays for staff to complete.</p>
+<p>Both kinds can only use what's recorded in Clio. Where the information is complete they do more of the work. Where it's missing, an accelerator leaves its placeholder for staff to complete, and an automatic section does what the table above says.</p>
 <p>In a Word document, calculated text also needs one step before the document is edited or filed. The step is the same for the calculated text in the standard; see <a href="../decisions/#what_staff_do_differently">What Staff Do Differently</a>.</p>
   </div>
 </article>
@@ -662,14 +720,20 @@
         
         
         
-        <a href="#what_they_do" data-active="false" data-depth="2">
-            What They Do
+        <a href="#accelerators" data-active="false" data-depth="2">
+            Accelerators
         </a>
+        
+        
+        <a href="#county_of_residence" data-active="false" data-depth="3">
+            County of Residence
+        </a>
+        
         
 
         
-        <a href="#county_of_residence" data-active="false" data-depth="2">
-            County of Residence
+        <a href="#automatic_sections" data-active="false" data-depth="2">
+            Automatic Sections
         </a>
         
 

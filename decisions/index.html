@@ -445,7 +445,7 @@
 <script>
     const updatedAt = document.getElementById("updated_at");
     if (updatedAt) {
-        const date = new Date('2026-12-23T01:35:49-06:00');
+        const date = new Date('2026-12-29T18:50:21-06:00');
         updatedAt.textContent = date.toLocaleDateString();
     }
 </script>
@@ -513,6 +513,11 @@
 <td><a href="../accelerators/">Accelerators</a></td>
 <td>Calculated text that shortens what staff fill in: county of residence, the discovery look-back, and some checkboxes</td>
 <td>Complete information on the matter</td>
+</tr>
+<tr>
+<td><a href="../accelerators/#automatic_sections">Automatic sections</a></td>
+<td>Sections that print only when a field in Clio calls for them, such as the one on a guardian ad litem</td>
+<td>Those fields filled in on every matter. Two of the sections print nothing on a blank, so nobody sees what was left out</td>
 </tr>
 <tr>
 <td>County and circuit lists</td>
@@ -631,6 +636,27 @@
 </tbody>
 </table></div>
 <p><strong>Meanwhile:</strong> both stay as typed.</p>
+<h3 id="children_clause">Children Clause<a class="headerlink" href="#children_clause" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should the settlement agreement for a couple without children still mention custody and support?</p>
+<p><em>Marital Settlement Agreement - No Children</em> says that no children were born to the parties. Its paragraph on the court's powers still mentions "the custody and support of the minor children" as terms the court can change.</p>
+<p><strong>Meanwhile:</strong> the paragraph prints as it does today. It's legal content, so the corrections leave it alone.</p>
+<h3 id="limits_on_a_health_care_agent">Limits on a Health Care Agent<a class="headerlink" href="#limits_on_a_health_care_agent" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should the health care power of attorney invite the client to set limits of their own?</p>
+<p><em>POA Healthcare</em> has a paragraph headed <em>Limitation on Powers Granted</em>, which says that the agent's powers are "subject to the following rules or limitations" and then lists none. All that follows is a sentence on the client's living will. Nothing asks whether the client wants any other limit, and there's no place to write one.</p>
+<p><strong>Meanwhile:</strong> the paragraph prints as typed, with no prompt for staff.</p>
+<h3 id="insurer_letters">Insurer Letters<a class="headerlink" href="#insurer_letters" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> does the firm need both letters to a client's health insurer?</p>
+<p><em>PI Ins NOR</em> and <em>NOR Our Client Medical Ins</em> each tell the insurer that the firm represents the client, and ask for its lien and an itemization of benefits, in nearly the same words. The second also gives the client's member ID and group number, and can say that treatment is continuing.</p>
+<p><strong>Meanwhile:</strong> both stay.</p>
+<h3 id="sex_in_clio">Sex in Clio<a class="headerlink" href="#sex_in_clio" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should staff record each client's and party's sex in Clio?</p>
+<div class="admonition warning">
+<p class="admonition-title">Note:</p>
+<p>Counts in this section were last updated December 23, 2026</p>
+</div>
+<p>This is the firm's choice, and nothing else in the proposal rests on it. The corrected templates leave a choice such as <code>[his|her]</code> in 211 places, in 46 templates. Clio already has a field that could settle them, and it's filled in for 7 of the 144 clients on open or pending family matters.</p>
+<p>A blank keeps the choice in the document, so staff would finish it as they do now. The templates would need one more pass first, to record which person each choice is about.</p>
+<p><strong>Meanwhile:</strong> every choice stays for staff.</p>
 <h3 id="pdf_forms">PDF Forms<a class="headerlink" href="#pdf_forms" title="Permanent link">☍</a></h3>
 <p><strong>Question:</strong> should two PDF forms become Word templates?</p>
 <p><em>Letter of Representation Pro Se Form</em> and <em>Tax Refund Payment Agreement</em> have merge tags in their text. Clio fills the tags in a Word template, but in these two it prints them as typed, such as <code>&lt;&lt;Matter.Client&gt;&gt;</code> where the client's name belongs.</p>
@@ -669,6 +695,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Four of today's names use <em>NOR</em>, as in <em>NOR Our Client Auto Ins</em>. The proposed names spell it out as <em>Notice of Representation</em>. That's our reading of it, for the firm to confirm.</p>
 <p>A new name changes nothing inside a template. Staff would have to learn the new names once, and a proposed name is ready for each template.</p>
 <p><strong>Meanwhile:</strong> every name stays, apart from the two Parenting Plans above.</p>
 <h3 id="template_removals">Template Removals<a class="headerlink" href="#template_removals" title="Permanent link">☍</a></h3>
@@ -861,6 +888,22 @@
         
         <a href="#typed_amounts" data-active="false" data-depth="3">
             Typed Amounts
+        </a>
+        
+        <a href="#children_clause" data-active="false" data-depth="3">
+            Children Clause
+        </a>
+        
+        <a href="#limits_on_a_health_care_agent" data-active="false" data-depth="3">
+            Limits on a Health Care Agent
+        </a>
+        
+        <a href="#insurer_letters" data-active="false" data-depth="3">
+            Insurer Letters
+        </a>
+        
+        <a href="#sex_in_clio" data-active="false" data-depth="3">
+            Sex in Clio
         </a>
         
         <a href="#pdf_forms" data-active="false" data-depth="3">

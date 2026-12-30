@@ -434,7 +434,7 @@
 <script>
     const updatedAt = document.getElementById("updated_at");
     if (updatedAt) {
-        const date = new Date('2026-12-23T00:08:43-06:00');
+        const date = new Date('2026-12-29T18:50:21-06:00');
         updatedAt.textContent = date.toLocaleDateString();
     }
 </script>
@@ -469,7 +469,7 @@
 </tr>
 <tr>
 <td><a href="decisions/#enhancements">Enhancements</a></td>
-<td>New help for staff: <span class="hover-card-trigger">accelerators<span class="hover-card">Calculated text that narrows what staff fill in, such as the counties that match a client's ZIP code. Staff still finish it.</span></span> and dropdown lists in place of typed fields</td>
+<td>New help for staff: <span class="hover-card-trigger">accelerators<span class="hover-card">Calculated text that narrows what staff fill in, such as the counties that match a client's ZIP code. Staff still finish it.</span></span>, <span class="hover-card-trigger">automatic sections<span class="hover-card">A section that keeps or deletes itself by what a field in Clio holds, such as the one on a guardian ad litem.</span></span>, and dropdown lists in place of typed fields</td>
 </tr>
 <tr>
 <td><a href="decisions/#recommendations">Recommendations</a></td>
@@ -479,22 +479,22 @@
 </table></div>
 <h3 id="what_the_audit_found">What the Audit Found<a class="headerlink" href="#what_the_audit_found" title="Permanent link">☍</a></h3>
 <p>Each bar counts <span class="hover-card-trigger">findings<span class="hover-card">One difference between a template and the standard, found by one rule.</span></span>. The two largest groups are text left for staff to complete, and details typed into templates that Clio already holds; <a href="audit/results/">Results</a> has the rest.</p>
-<div class="echarts" id="qEjGO5" style="width:100%;height:306px;">
+<div class="echarts" id="2eGUDs" style="width:100%;height:306px;">
 <script defer="true" type="text/javascript">
-        const targetqEjGO5 = document.getElementById('qEjGO5');
-        const chartqEjGO5 = echarts.init(targetqEjGO5, 'shadcn', { renderer: 'svg' });
-        chartqEjGO5.setOption({"color":["#457778"],"aria":{"enabled":true},"tooltip":{},"grid":{"left":127,"right":48,"top":0,"bottom":0},"xAxis":{"type":"value","show":false},"yAxis":{"type":"category","inverse":true,"axisTick":{"show":false},"axisLine":{"show":false},"data":["Placeholders","Replaced details","Formatting","Typed values","Wording","Dates","Letterhead","Merge tags","Calculated fields"]},"series":[{"name":"Findings","type":"bar","barWidth":16,"itemStyle":{"borderRadius":[0,4,4,0]},"label":{"show":true,"position":"right"},"data":[{"value":1107,"label":{"formatter":"1,107"}},{"value":680,"label":{"formatter":"680"}},{"value":299,"label":{"formatter":"299"}},{"value":139,"label":{"formatter":"139"}},{"value":58,"label":{"formatter":"58"}},{"value":50,"label":{"formatter":"50"}},{"value":28,"label":{"formatter":"28"}},{"value":13,"label":{"formatter":"13"}},{"value":2,"label":{"formatter":"2"}}]}]});
-        window.addEventListener('resize', function() { chartqEjGO5.resize(); });
-        const observerqEjGO5 = new IntersectionObserver((entries) => {
+        const target2eGUDs = document.getElementById('2eGUDs');
+        const chart2eGUDs = echarts.init(target2eGUDs, 'shadcn', { renderer: 'svg' });
+        chart2eGUDs.setOption({"color":["#457778"],"aria":{"enabled":true},"tooltip":{},"grid":{"left":127,"right":48,"top":0,"bottom":0},"xAxis":{"type":"value","show":false},"yAxis":{"type":"category","inverse":true,"axisTick":{"show":false},"axisLine":{"show":false},"data":["Placeholders","Replaced details","Formatting","Typed values","Wording","Dates","Letterhead","Merge tags","Calculated fields"]},"series":[{"name":"Findings","type":"bar","barWidth":16,"itemStyle":{"borderRadius":[0,4,4,0]},"label":{"show":true,"position":"right"},"data":[{"value":1107,"label":{"formatter":"1,107"}},{"value":680,"label":{"formatter":"680"}},{"value":299,"label":{"formatter":"299"}},{"value":139,"label":{"formatter":"139"}},{"value":58,"label":{"formatter":"58"}},{"value":50,"label":{"formatter":"50"}},{"value":28,"label":{"formatter":"28"}},{"value":13,"label":{"formatter":"13"}},{"value":2,"label":{"formatter":"2"}}]}]});
+        window.addEventListener('resize', function() { chart2eGUDs.resize(); });
+        const observer2eGUDs = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    chartqEjGO5.resize();
-                    observerqEjGO5.disconnect(); // Stop observing if you want a one-time trigger
+                    chart2eGUDs.resize();
+                    observer2eGUDs.disconnect(); // Stop observing if you want a one-time trigger
                 }
             });
         });
 
-        observerqEjGO5.observe(targetqEjGO5);
+        observer2eGUDs.observe(target2eGUDs);
         </script>
 </div>
 <details>
