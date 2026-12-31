@@ -445,7 +445,7 @@
 <script>
     const updatedAt = document.getElementById("updated_at");
     if (updatedAt) {
-        const date = new Date('2026-12-30T17:11:25-06:00');
+        const date = new Date('2026-12-30T21:13:29-06:00');
         updatedAt.textContent = date.toLocaleDateString();
     }
 </script>
@@ -485,7 +485,7 @@
 <ul>
 <li><strong>Every template is corrected</strong> for everything the audit reports, described in <a href="../audit/checks/">What It Checks</a>.</li>
 <li><strong>Each detail comes from one place in Clio</strong>, described in <a href="../clio-changes/">Clio Changes</a>.</li>
-<li><strong>Final text is calculated where Clio has the answer:</strong> today's date, children's ages and number, wording about minor children, and which side the firm's client is on. The number of children is only as complete as the children entered in Clio; their names print beside it, so one who's missing can be seen.</li>
+<li><strong>Final text is calculated where Clio has the answer:</strong> today's date, children's ages and number, wording about minor children, and which side the firm's client is on. <em>Minor</em> means under 18 on the day the document is generated. The number of children is only as complete as the children entered in Clio; their names print beside it, so one who's missing can be seen.</li>
 </ul>
 <p>The legal content of the templates doesn't change.</p>
 <h3 id="what_staff_do_differently">What Staff Do Differently<a class="headerlink" href="#what_staff_do_differently" title="Permanent link">☍</a></h3>
@@ -640,6 +640,11 @@
 <p><strong>Question:</strong> should the settlement agreement for a couple without children still mention custody and support?</p>
 <p><em>Marital Settlement Agreement - No Children</em> says that no children were born to the parties. Its paragraph on the court's powers still mentions "the custody and support of the minor children" as terms the court can change.</p>
 <p><strong>Meanwhile:</strong> the paragraph prints as it does today. It's legal content, so the corrections leave it alone.</p>
+<h3 id="children_who_are_18">Children Who Are 18<a class="headerlink" href="#children_who_are_18" title="Permanent link">☍</a></h3>
+<p><strong>Question:</strong> should the sections on child support flag a child who's 18, such as one still in high school?</p>
+<p>The standard counts a child as a minor until they turn 18. When a sentence says <em>minor</em>, a child who's 18 on the day the document is generated is left out of its count and its list, and nothing in the document says so. When a sentence is about every child born to the parties, the child stays in.</p>
+<p>Whether that's right for support is the attorneys' call.</p>
+<p><strong>Meanwhile:</strong> nothing is flagged, so staff check the names against the matter.</p>
 <h3 id="limits_on_a_health_care_agent">Limits on a Health Care Agent<a class="headerlink" href="#limits_on_a_health_care_agent" title="Permanent link">☍</a></h3>
 <p><strong>Question:</strong> should the health care power of attorney invite the client to set limits of their own?</p>
 <p><em>POA Healthcare</em> has a paragraph headed <em>Limitation on Powers Granted</em>, which says that the agent's powers are "subject to the following rules or limitations" and then lists none. All that follows is a sentence on the client's living will. Nothing asks whether the client wants any other limit, and there's no place to write one.</p>
@@ -652,9 +657,9 @@
 <p><strong>Question:</strong> should staff record each client's and party's sex in Clio?</p>
 <div class="admonition warning">
 <p class="admonition-title">Note:</p>
-<p>Counts in this section were last updated December 23, 2026</p>
+<p>The count of choices was last updated December 30, 2026; the count of clients, December 23, 2026</p>
 </div>
-<p>This is the firm's choice, and nothing else in the proposal rests on it. The corrected templates leave a choice such as <code>[his|her]</code> in 211 places, in 46 templates. Clio already has a field that could settle them, and it's filled in for 7 of the 144 clients on open or pending family matters.</p>
+<p>This is the firm's choice, and nothing else in the proposal rests on it. The corrected templates leave a choice such as <code>[his|her]</code> in 270 places, in 60 templates. Clio already has a field that could settle them, and it's filled in for 7 of the 144 clients on open or pending family matters.</p>
 <p>A blank keeps the choice in the document, so staff would finish it as they do now. The templates would need one more pass first, to record which person each choice is about.</p>
 <p><strong>Meanwhile:</strong> every choice stays for staff.</p>
 <h3 id="pdf_forms">PDF Forms<a class="headerlink" href="#pdf_forms" title="Permanent link">☍</a></h3>
@@ -892,6 +897,10 @@
         
         <a href="#children_clause" data-active="false" data-depth="3">
             Children Clause
+        </a>
+        
+        <a href="#children_who_are_18" data-active="false" data-depth="3">
+            Children Who Are 18
         </a>
         
         <a href="#limits_on_a_health_care_agent" data-active="false" data-depth="3">
