@@ -462,7 +462,7 @@
 
 
 <h3 id="audit.templates" class="doc doc-heading">
-            <code class=" language-python"><span class="n">templates</span><span class="p">()</span></code>
+            <code class=" language-python"><span class="n">templates</span><span class="p">(</span><span class="n">held</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
 
 <a href="#audit.templates" class="headerlink" title="Permanent link">☍</a></h3>
 
@@ -470,6 +470,7 @@
     <div class="doc doc-contents first">
 
         <p>Run every rule over the library and return the findings audit.toml selects and does not let stand.</p>
+<p><code>held</code> is the templates to read in the library's place, as <code>library()</code> returns it: the corrected copies.</p>
 
 
     </div>
